@@ -45,15 +45,17 @@ Then we have to keep it up to date as we work with it, back it up, configure it.
 All this is pretty simple with 2 machines and not very labour intensive. 
 What happens when we get to 10? 100? 1000?
 
+![StandardiseAutomateIterate](https://github.com/parmstro/RH-ISAM/wiki/images/RHIS_Standardize.png)
+
 Each team can take their own approach to these challenges.
 Then when they come together, we get standards that, well, aren’t so standard anymore.
 Standardisation requires refactoring.
 When refactoring, we need to ensure composability. 
 Standardisation and composability delivers the requirements for Automation.
 
-*This* is the way we do “X”
-So, we need standardization before we can automate.
-Its not done, because its never perfect. Perfect is the enemy of Good.
-So we Iterate. 
+"**This** is the way we deliver on *X*"
 
-![StandardiseAutomateIterate](https://github.com/parmstro/RH-ISAM/wiki/images/RHIS_Standardize.png)
+It's not done, because it's never perfect. Perfect is the enemy of Good.
+
+We Iterate. We Layer. We Accelerate
+
