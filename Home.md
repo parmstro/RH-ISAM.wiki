@@ -19,11 +19,41 @@ Aging and end-of-life operating system platforms present serious operational and
 RHIS is used to modernise IT workload deployments without disrupting critical business while adopting recommended practices.
 RHIS uses automation and infrastructure as code to deliver these composable standard operating environment workflows delivering workload instances and virtual machines using gitOps methodology.
 
-
-This workload centric approach allows IT organizations to do the following:
+This workload-centric approach allows IT organizations to do the following:
 - Adopt Red Hat recommended practices and workflows.
 - Run workloads on Red Hat Enterprise Linux at scale in a hybrid multi-cloud environment.
 - Simplify cloud migrations and re-deployments
 - Modernization of existing workloads by upgrading major releases in-place and converting workloads to RHEL.
 - Reduce technical debt, operationalise security and compliance, automate delivery, patching and maintenance.
 
+<br>
+
+> 
+> ### "Automating a snowflake simply creates a very expensive snowflake and a bunch of brittle code."
+>
+> ##### \- Anonymous Platform Architect
+>
+
+<br>
+
+Linux adoption is no different than any other operating system. 
+It starts with 1 person deploying 1 server and figuring out how it is supposed to work. 
+Then create a second system and connect the systems on a network. 
+Now figure out all the things that make systems talk and play nice with each other on a network.
+Authentication, Name Services, Time Services, etc.. all the things that are there before we even think about putting an application on a system.
+Then we have to keep it up to date as we work with it, back it up, configure it. 
+All this is pretty simple with 2 machines and not very labour intensive. 
+What happens when we get to 10? 100? 1000?
+
+Each team can take their own approach to these challenges.
+Then when they come together, we get standards that, well, aren’t so standard anymore.
+Standardisation requires refactoring.
+When refactoring, we need to ensure composability. 
+Standardisation and composability delivers the requirements for Automation.
+
+*This* is the way we do “X”
+So, we need standardization before we can automate.
+Its not done, because its never perfect. Perfect is the enemy of Good.
+So we Iterate. 
+
+![StandardiseAutomateIterate](./images/RHIS_Standarize.png)
