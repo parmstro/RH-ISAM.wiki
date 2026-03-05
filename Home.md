@@ -62,4 +62,4 @@ We Iterate. We Layer. We Accelerate
 -----
 **Prev: **
 
-**Next: [Standard Operating Environments](https://github.com/parmstro/RH-ISAM/wiki/2-Standard-Operating-Environments)**
+**Next: [Standard Operating Environments](https://github.com/parmstro/RH-ISAM/wiki/2%E2%80%90Standard%E2%80%90Operating%E2%80%90Environment)**
