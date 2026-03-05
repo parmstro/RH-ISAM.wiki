@@ -1,4 +1,4 @@
-Welcome to the Red Hat Infrastructure Standard Adoption Model wiki!
+Welcome to the Red Hat Infrastructure Standard Adoption Model
 -----
 
 This is the new home of the documentation for the Red Hat Infrastructure Standard Adoption Model (RH-ISAM) documentation.
