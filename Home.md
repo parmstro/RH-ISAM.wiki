@@ -56,4 +56,4 @@ So, we need standardization before we can automate.
 Its not done, because its never perfect. Perfect is the enemy of Good.
 So we Iterate. 
 
-![StandardiseAutomateIterate](./images/RHIS_Standarize.png)
+![StandardiseAutomateIterate](https://github.com/parmstro/RH-ISAM/wiki/images/RHIS_Standardize.png)
